@@ -31,4 +31,5 @@ func visibleContainerFrame(placementView: YMPlacementView) -> CGRect {
 
 Here, an example visible frame is highlighted in red:
 
-![visible_frame](visible_frame.gif)
+
+![visible_frame](/wiki/visible_frame.gif)
