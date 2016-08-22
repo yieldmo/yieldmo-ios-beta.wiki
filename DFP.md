@@ -21,7 +21,7 @@ This document outlines the integration steps needed for DFP customers. After int
 
 Please add every placement/ad unit with Yieldmo as a custom network as shown below:
 
-![dfp_config](dfp_config.png)
+![dfp_config](https://yieldmo-builds.s3.amazonaws.com/sdk/publish/iOS/documentationAssets/dfp_config.png)
 
 The parameter is your Yieldmo app id followed by the placement id, separated by an underscore.  For example: <yieldmo-app-id>_<placementid>.
 
