@@ -32,4 +32,4 @@ func visibleContainerFrame(placementView: YMPlacementView) -> CGRect {
 Here, an example visible frame is highlighted in red:
 
 
-![Visible Frame](https://raw.githubusercontent.com/wiki/yieldmo/yieldmo-ios-beta/visible_frame.gif)
+![Visible Frame](https://yieldmo-builds.s3.amazonaws.com/sdk/publish/iOS/documentationAssets/visible_frame.gif)
