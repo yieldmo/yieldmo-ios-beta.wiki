@@ -1,13 +1,13 @@
 ## iOS-SDK-Beta
  * [Home](Home)
+ * [Key Terms](Key-Terms)
 
- Start Here
+ **Start Here**
     * [Before You Launch](Before-You-Launch)
     * [DFP](DFP)
     * [Getting Started](Getting-Started)
-    * [Key Terms](Key-Terms)
 
-  iOS Version Support
+  **iOS Version Support**
      * [iOS 10 Beta Support](iOS-10-Support)
      * [iOS 9 Support](SDK-iOS-9-Support)
 
