@@ -7,7 +7,7 @@
     * [Getting Started](Getting-Started)
     * [Key Terms](Key-Terms)
 
-  OS Support
+  iOS Version Support
      * [iOS 10 Beta Support](iOS-10-Support)
      * [iOS 9 Support](SDK-iOS-9-Support)
 
