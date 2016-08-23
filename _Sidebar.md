@@ -1,11 +1,11 @@
 ## iOS-SDK-Beta
  * [Home](Home)
 
-Start Here
-     * [Before You Launch](Before-You-Launch)
-     * [DFP](DFP)
-     * [Getting Started](Getting-Started)
-     * [Key Terms](Key-Terms)
+ Start Here
+    * [Before You Launch](Before-You-Launch)
+    * [DFP](DFP)
+    * [Getting Started](Getting-Started)
+    * [Key Terms](Key-Terms)
 
  * [Location Targeting](Location-Targeting)
  * [Logging](Logging)
