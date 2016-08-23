@@ -1,11 +1,12 @@
-## iOS SDK
+## iOS-SDK-Beta
  * [Home](Home)
- * [Before You Launch](Before-You-Launch)
- * [DFP](DFP)
- * [Getting Started](Getting-Started)
- * [iOS 10 Beta Support](iOS-10-Support)
- * [iOS 9 Support](SDK-iOS-9-Support)
- * [Key Terms](Key-Terms)
+
+Start Here
+     * [Before You Launch](Before-You-Launch)
+     * [DFP](DFP)
+     * [Getting Started](Getting-Started)
+     * [Key Terms](Key-Terms)
+
  * [Location Targeting](Location-Targeting)
  * [Logging](Logging)
  * [Page View](Page-View)
@@ -13,3 +14,7 @@
  * [Upgrade Guide](Upgrade-Guide)
  * [Visible Frame](Visible-Frame)
  * [YMPlacementViewDelegate Methods](YMPlacementViewDelegate-Methods)
+
+ OS Support
+     * [iOS 10 Beta Support](iOS-10-Support)
+     * [iOS 9 Support](SDK-iOS-9-Support)
