@@ -7,6 +7,10 @@
     * [Getting Started](Getting-Started)
     * [Key Terms](Key-Terms)
 
+  OS Support
+     * [iOS 10 Beta Support](iOS-10-Support)
+     * [iOS 9 Support](SDK-iOS-9-Support)
+
  * [Location Targeting](Location-Targeting)
  * [Logging](Logging)
  * [Page View](Page-View)
@@ -15,6 +19,3 @@
  * [Visible Frame](Visible-Frame)
  * [YMPlacementViewDelegate Methods](YMPlacementViewDelegate-Methods)
 
- OS Support
-     * [iOS 10 Beta Support](iOS-10-Support)
-     * [iOS 9 Support](SDK-iOS-9-Support)
