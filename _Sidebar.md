@@ -13,7 +13,7 @@
  * [Plist Configuration](Plist-Configuration)
  * [Upgrade Guide](Upgrade-Guide)
  * [Visible Frame](Visible-Frame)
- * [YMPlacementViewDelegate Methods](YMPlacementViewDelegate-Methods)
+* [YMPlacementViewDelegate Methods](YMPlacementViewDelegate-Methods)
 
  OS Support
      * [iOS 10 Beta Support](iOS-10-Support)
