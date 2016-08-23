@@ -8,10 +8,12 @@
    * [Before You Launch](Before-You-Launch)
    * [DFP](DFP)
    * [Getting Started](Getting-Started)
+***
 
 **iOS Version Support**
    * [iOS 10 Beta Support](iOS-10-Support)
    * [iOS 9 Support](SDK-iOS-9-Support)
+***
 
  * [Location Targeting](Location-Targeting)
  * [Page View](Page-View)
