@@ -14,10 +14,14 @@
    * [iOS 9 Support](SDK-iOS-9-Support)
 
  * [Location Targeting](Location-Targeting)
- * [Logging](Logging)
  * [Page View](Page-View)
  * [Plist Configuration](Plist-Configuration)
- * [Upgrade Guide](Upgrade-Guide)
  * [Visible Frame](Visible-Frame)
  * [YMPlacementViewDelegate Methods](YMPlacementViewDelegate-Methods)
+
+**Troubleshooting & Logging**
+  * [Logging](Logging)
+
+**Have a previous SDK?**
+ * [Upgrade Guide](Upgrade-Guide)
 
