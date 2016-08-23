@@ -1,4 +1,4 @@
-# Yieldmo SDK v4.0
+# Yieldmo SDK v4.0 (beta)
 ## Supported Ad Formats
 * Hyperscroller
 * Video
